@@ -1,6 +1,6 @@
 # PLAN15 — `open-in-cmux`: cmux 2 の新 CLI に移行する（dock 列の扱いを確定）
 
-> Status: Confirmed · Depends-on: PLAN6, PLAN10
+> Status: Superseded · Depends-on: PLAN6, PLAN10 · Superseded by: PLAN16
 
 ## Summary（サマリー）
 - **What:** [[PLAN14]] の次版。PLAN14 の要確認 1 への回答（PROMPT15: A）を反映し、**画面端の dock 列は「右のペイン」にも markdown ペイン探しにも数えない**ことにした。それ以外は PLAN14 と同じ: cmux 2.0.0 で `cmux tree` / `cmux markdown open` が無くなり何も開けない問題を、`identify` + `session current snapshot` + アプリ操作 `file.open`（ペインを対象に取る）+ `tab.moveToNewSplit` で置き換える。
