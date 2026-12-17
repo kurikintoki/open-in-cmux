@@ -1,6 +1,6 @@
 # PLAN13 — `open-in-cmux`: cmux 2 の新 CLI に移行する（`cmux tree` / `cmux markdown open` の廃止）
 
-> Status: Draft · Depends-on: PLAN6, PLAN10
+> Status: Superseded · Depends-on: PLAN6, PLAN10 · Superseded by: PLAN14
 
 ## Summary（サマリー）
 - **What:** cmux 2.0.0 で `cmux tree` と `cmux markdown` スコープが消えたため、`open_in_cmux.py` はレイアウトも読めず、フォールバックの分割も失敗して何も開けない。新 CLI（`identify` / `session snapshot` / `pane … neighbor` / `tab list` / `open` / `tab … move`）に置き換え、PLAN6・PLAN10 の「どこに開くか」の挙動を保つ。
