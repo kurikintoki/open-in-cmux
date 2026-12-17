@@ -8,7 +8,10 @@ Source: `.claude/skills/open-in-cmux/` (`SKILL.md`, `open_in_cmux.py`, `test_ope
 exposed globally through the symlink `~/.claude-personal/skills/open-in-cmux`. The hook entry is
 in `~/.claude-personal/settings.json`. Spec: `03_plans/PLAN2.md` (hook, CLI) + `03_plans/PLAN4.md`
 (watcher) + `03_plans/PLAN6.md` and `03_plans/PLAN10.md` (where it opens: a tab in the pane
-already on the right, else a tab in another pane that already shows markdown, else a new split).
+already on the right, else a tab in another pane that already shows markdown, else a new split)
++ `03_plans/PLAN18.md` (cmux 2 CLI: `identify`, `session current snapshot`, `action run file.open`,
+`pane … split`, `terminal … close`; docked columns don't count; watcher `--pane`, alias `--surface`).
+cmux 1 (`cmux tree`, `cmux markdown open`) is no longer supported.
 
 **On this machine the hook never runs:** the managed policy sets `allowManagedHooksOnly: true`, so
 user hooks aren't loaded. The watcher is the working trigger here. Don't edit the managed policy.

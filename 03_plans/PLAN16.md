@@ -1,6 +1,6 @@
 # PLAN16 — `open-in-cmux`: cmux 2 の新 CLI に移行する（Phase 0b の結果を反映）
 
-> Status: Draft · Depends-on: PLAN6, PLAN10
+> Status: Superseded · Depends-on: PLAN6, PLAN10 · Superseded by: PLAN17
 
 ## Summary（サマリー）
 - **What:** [[PLAN15]] の次版。PROMPT16 の Phase 0b の実機出力を反映した。`file.open --target <pane>` は指定ペインの末尾に markdown タブを足して選択し、2 つ目も置き換えずタブが増える。`tab.moveToNewSplit --direction right` で右に新しいペインができる。→ 決定 4 の「置けない場合」には当たらず、この方針で実装できる。
