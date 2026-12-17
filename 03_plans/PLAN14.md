@@ -1,6 +1,6 @@
 # PLAN14 — `open-in-cmux`: cmux 2 の新 CLI に移行する（実機確認を反映）
 
-> Status: Draft · Depends-on: PLAN6, PLAN10
+> Status: Superseded · Depends-on: PLAN6, PLAN10 · Superseded by: PLAN15
 
 ## Summary（サマリー）
 - **What:** [[PLAN13]] の次版。PLAN13 の要確認への回答（PROMPT14）と Phase 0 の実機出力を反映した。cmux 2.0.0 で `cmux tree` / `cmux markdown open` が無くなり何も開けない問題を、`identify` + `session current snapshot` + アプリ操作 `file.open`（ペインを対象に取る）+ `tab.moveToNewSplit` で置き換える。
